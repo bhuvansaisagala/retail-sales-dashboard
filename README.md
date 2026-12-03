@@ -1,3 +1,6 @@
+<img width="1212" height="692" alt="Screenshot 2026-09-20 180110" src="https://github.com/user-attachments/assets/2651aa43-0c1f-496f-a68b-f8b0041b15f7" />
+<img width="1212" height="691" alt="Screenshot 2026-09-20 180054" src="https://github.com/user-attachments/assets/71414317-74f3-41e0-a22c-1f0af75f28b9" />
+<img width="1215" height="697" alt="Screenshot 2026-09-20 180040" src="https://github.com/user-attachments/assets/c48c0e74-65be-4640-8521-edcd61b567c3" />
 # retail-sales-dashboard
 
 A Power BI dashboard analyzing e-commerce sales, products and customers built as personal project
